@@ -7,7 +7,6 @@ Most of what I build comes from running my own work with AI agents: tools that m
 ## Open source
 
 - **[brain-sim](https://github.com/KeatonSimons/brain-sim)**: watch an AI agent setup think, on a real 3D brain. Works with Claude Code out of the box.
-- **[snow-globe](https://github.com/KeatonSimons/snow-globe)**: a living backdrop for the Claude desktop app, a black hole that eats its galaxy as your conversation fills.
 
 ## Music
 
