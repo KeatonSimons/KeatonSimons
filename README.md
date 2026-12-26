@@ -1,12 +1,12 @@
 # Keaton Simons
 
-I'm a musical director, singer-songwriter, producer and guitarist, and I also build software.
+I'm a musical director, singer-songwriter, producer and guitarist. I also design and build software: apps for working musicians, and custom tools for real businesses.
 
-Most of what I build comes from running my own work with AI agents: tools that make an agent setup easier to watch, safer to trust, and harder to break. I'm open to software projects for real businesses: custom tools, AI agent setups and apps.
+I'm open to new software projects.
 
 ## Open source
 
-- **[brain-sim](https://github.com/KeatonSimons/brain-sim)**: watch an AI agent setup think, on a real 3D brain. Works with Claude Code out of the box.
+- **[brain-sim](https://github.com/KeatonSimons/brain-sim)**: a real 3D brain that lights up as a set of software agents does its work.
 
 ## Music
 
